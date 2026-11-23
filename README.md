@@ -9,6 +9,7 @@ Each task demonstrates practical applications of Python, Machine Learning, and N
 
 ### Task 01 - Simple Chatbot
 - A Python-based chatbot with predefined responses.
+
 - Demonstrates basic input handling and conditional logic.
 - Run: `python Task01_Chatbot.py`
 
